@@ -7,10 +7,10 @@ L'écran de la salle affiche une image 16:9 tirée de chaque film, s'il en exist
 1. Créez un compte sur https://www.themoviedb.org, puis Paramètres › API › « Demander une clé » (usage personnel).
 2. Dans le Terminal :
    ```bash
-   cd "/Users/mika/Desktop/CLAUDE CODE/CINELUX"
+   cd chemin/vers/le/dossier-du-projet
    TMDB_KEY=VOTRE_CLE python3 tools/fetch-scenes.py
    ```
-3. Rechargez CINÉLUX (Cmd+Maj+R). Pour le Pixel, republiez : `./deploy/deploy.sh mika@192.168.1.91`.
+3. Rechargez CINÉLUX (Cmd+Maj+R). Pour le Pixel, republiez : `./deploy/deploy.sh UTILISATEUR@ADRESSE-DU-RASPBERRY`.
 
 ## Ou à la main
 Déposez simplement une image 16:9 (idéalement 1280 × 720 ou plus) nommée `<id>.jpg` dans `img/scene/`.

@@ -2,15 +2,15 @@
 
 ## 1. Publier sur le Raspberry (depuis le Mac)
 
-Remplacez `mika@192.168.1.91` par votre utilisateur et l'adresse de votre Raspberry :
+Remplacez `UTILISATEUR@ADRESSE-DU-RASPBERRY` par votre utilisateur et l'adresse de votre Raspberry :
 
 ```bash
-cd "/Users/mika/Desktop/CLAUDE CODE/CINELUX"
-./deploy/deploy.sh mika@192.168.1.91
+cd chemin/vers/le/dossier-du-projet
+./deploy/deploy.sh UTILISATEUR@ADRESSE-DU-RASPBERRY
 ```
 
 Le script envoie les fichiers, installe nginx si besoin et affiche l'adresse finale
-(ex. `http://192.168.1.42:8080`). Pour un autre port : `PORT=9000 ./deploy/deploy.sh …`
+(ex. `http://ADRESSE-DU-RASPBERRY:8080`). Pour un autre port : `PORT=9000 ./deploy/deploy.sh …`
 
 Sans `rsync`/`ssh` : copiez `deploy/CINELUX-site.zip` sur le Raspberry (clé USB, `scp`),
 dézippez, puis `sudo bash setup-pi.sh` dans le dossier obtenu.

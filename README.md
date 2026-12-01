@@ -35,6 +35,9 @@ puis ouvrir http://localhost:8731/index.html (les extraits vidéo demandent un s
 | `deploy/` | Déploiement sur Raspberry Pi |
 | `archives/` | Anciens essais (études de logos, page de test), non publiés |
 
+## Crédits et licences
+Polices, bibliothèques et images : voir [CREDITS.md](CREDITS.md).
+
 ## Liens
 - Prototype : https://mik2a-coder.github.io/u-cinema/
 - **Page d'erreur réseau (mini-jeu)** : https://mik2a-coder.github.io/u-cinema/#x:0:off
